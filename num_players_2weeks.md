@@ -1,4 +1,4 @@
-The games which were started by the higher number of people during the first two weeks of July
+The games which were started by the highest number of people during the first two weeks of July
 
    1. [Red Faction Guerrilla Re-Mars-tered](https://store.steampowered.com/app/667720) (num_players_2weeks=77)
    2. [Warframe](https://store.steampowered.com/app/230410) (num_players_2weeks=53)
