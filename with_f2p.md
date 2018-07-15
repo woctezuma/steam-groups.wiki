@@ -1,0 +1,15 @@
+You will find below stats regarding the libraries of members of the [ResetEra](https://steamcommunity.com/groups/ResetEra/) Steam group.
+
+# Including F2P players
+
+## Overall stats
+
+* [The most played games ever](https://github.com/woctezuma/steam-groups/wiki/playtime_forever_f2p)
+
+* [The games with the highest number of owners](https://github.com/woctezuma/steam-groups/wiki/num_players_forever_f2p)
+
+## Two-week stats (July 1st - July 14th)
+
+* [The most played games](https://github.com/woctezuma/steam-groups/wiki/playtime_2weeks_f2p)
+
+* [The games which were started by the highest number of people](https://github.com/woctezuma/steam-groups/wiki/num_players_2weeks_f2p)
