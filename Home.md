@@ -1,4 +1,4 @@
-Welcome to the Steam-Groups wiki!
+You will find below stats regarding the libraries of members of the [ResetEra](https://steamcommunity.com/groups/ResetEra/) Steam group.
 
 # Overall stats
 
