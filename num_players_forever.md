@@ -1,4 +1,4 @@
-The games which were started by the higher number of people overall
+The games with the highest number of owners
 
    1. [Left 4 Dead 2](https://store.steampowered.com/app/550) (num_players_forever=499)
    2. [Amnesia: The Dark Descent](https://store.steampowered.com/app/57300) (num_players_forever=493)
